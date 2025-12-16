@@ -1,0 +1,3 @@
+Error trends by minute
+2000-10-11 02:26 -> 2 error(s)
+Overall error rate: 50.00%
